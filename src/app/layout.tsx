@@ -19,13 +19,12 @@ const CONVERSION_LABEL = "XXXXXXXXXXXXXXX"; // Replace with actual Label
 
 export const metadata: Metadata = {
   title: "Top 10 UK Platforms | Best Digital Platforms Reviewed",
-  description: "Compare the top 10 digital platforms in the UK. Expert reviews, exclusive bonuses, and rapid payouts for 2026.",
+  description: "Compare the top 10 digital platforms in the UK. Expert reviews and exclusive bonuses for 2026.",
   icons: {
     icon: [
-      { url: "/favicon.png", sizes: "64x64", type: "image/png" },
-      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/logox.png", sizes: "64x64", type: "image/png" },
     ],
-    apple: "/favicon.png",
+    apple: "/logox.png",
   },
 };
 

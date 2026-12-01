@@ -1,0 +1,7 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer Red Ring -->
+  <circle cx="100" cy="100" r="90" stroke="#ff0000" stroke-width="15" fill="none"/>
+  
+  <!-- "18+" Text -->
+  <text x="50%" y="62%" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="80" fill="#ff0000" dominant-baseline="middle">18+</text>
+</svg>

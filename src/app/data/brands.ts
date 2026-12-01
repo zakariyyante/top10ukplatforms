@@ -13,7 +13,7 @@ export const brands: Brand[] = [
   {
     id: "grosvenor-casinos",
     name: "Grosvenor Casinos",
-    logo: "/logos/grossvenor.html", // Path as found in /public/logos/
+    logo: "/logos/grosvenor.png", // Path as found in /public/logos/
     rating: 10.0,
     bonus: "£40 Bonus + 100 Free Spins When You Deposit £20",
     url: "https://ads.grosvenorcasinos.com/redirect.aspx?pid=1917562&bid=4892&clickid=",

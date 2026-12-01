@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
+import Image from "next/image";
 import { Brand } from "../data/brands";
 import BrandCard from "./BrandCard";
 import Header from "./Header";
@@ -37,7 +38,7 @@ export default function MobileModal({ brands }: MobileModalProps) {
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-[100] bg-background overflow-y-auto">
+    <div className="fixed inset-0 z-[100] bg-black overflow-y-auto">
       <div className="relative min-h-screen flex flex-col">
         {/* Close button */}
         <button 
@@ -52,8 +53,11 @@ export default function MobileModal({ brands }: MobileModalProps) {
         <Header />
         
         <main className="flex-grow container mx-auto px-4 py-8">
-          <div className="text-center mb-8">
-            <div className="inline-block bg-accent px-4 py-1 rounded-full text-white text-xs font-bold uppercase mb-4">
+          <div className="text-center mb-8 flex flex-col items-center">
+            <div className="relative w-12 h-12 mb-4">
+              <Image src="/18-plus-logo.svg" alt="18+" fill className="object-contain" />
+            </div>
+            <div className="inline-block bg-primary px-4 py-1 rounded-full text-white text-xs font-bold uppercase mb-4">
               Exclusive Mobile Offers
             </div>
             <h2 className="text-3xl font-black text-white italic uppercase tracking-tighter">
