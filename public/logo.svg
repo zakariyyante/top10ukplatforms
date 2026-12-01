@@ -1,0 +1,13 @@
+<svg width="640" height="160" viewBox="0 0 640 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shield Icon -->
+  <path d="M50 20 L90 40 L90 90 C90 115 70 135 50 140 C30 135 10 115 10 90 L10 40 Z" fill="#f97316" />
+  <path d="M50 45 L75 70 L50 75 L65 105 L30 70 L55 65 Z" fill="white" />
+  
+  <!-- Wordmark -->
+  <text x="110" y="80" font-family="Arial, sans-serif" font-weight="900" font-style="italic" font-size="48" fill="#f97316">TOP 10</text>
+  <text x="275" y="80" font-family="Arial, sans-serif" font-weight="900" font-style="italic" font-size="48" fill="#3b82f6">UK</text>
+  <text x="355" y="80" font-family="Arial, sans-serif" font-weight="900" font-style="italic" font-size="48" fill="white">PLATFORMS</text>
+  
+  <!-- Sub-line -->
+  <text x="112" y="115" font-family="Arial, sans-serif" font-weight="500" font-size="14" fill="#94a3b8" letter-spacing="0.3em">TOP10UKPLATFORMS.COM</text>
+</svg>
