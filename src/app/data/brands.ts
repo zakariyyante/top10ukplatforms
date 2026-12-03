@@ -10,16 +10,16 @@ export interface Brand {
 }
 
 export const brands: Brand[] = [
-  {
-    id: "grosvenor-casinos",
-    name: "Grosvenor Casinos",
-    logo: "/logos/grosvenor.png", // Path as found in /public/logos/
-    rating: 10.0,
-    bonus: "£40 Bonus + 100 Free Spins When You Deposit £20",
-    url: "https://ads.grosvenorcasinos.com/redirect.aspx?pid=1917562&bid=4892&clickid=",
-    isMobile: true,
-    votes: 2450,
-  },
+  // {
+  //   id: "grosvenor-casinos",
+  //   name: "Grosvenor Casinos",
+  //   logo: "/logos/grosvenor.png", // Path as found in /public/logos/
+  //   rating: 10.0,
+  //   bonus: "£40 Bonus + 100 Free Spins When You Deposit £20",
+  //   url: "https://ads.grosvenorcasinos.com/redirect.aspx?pid=1917562&bid=4892&clickid=",
+  //   isMobile: true,
+  //   votes: 2450,
+  // },
   {
     id: "grand-ivy",
     name: "GrandIvy",
@@ -30,26 +30,26 @@ export const brands: Brand[] = [
     isMobile: true,
     votes: 1820,
   },
-  {
-    id: "gg-poker",
-    name: "GG Poker",
-    logo: "/logos/ggpoker.png",
-    rating: 9.6,
-    bonus: "100% matched deposit up to $600!",
-    url: "https://click.ggpartners.com/?serial=10614&creative_id=75&anid=",
-    isMobile: false,
-    votes: 1540,
-  },
-  {
-    id: "rialto-casino",
-    name: "Rialto Casino",
-    logo: "/logos/rialto.avif",
-    rating: 9.4,
-    bonus: "Enjoy 100 Free Spins When You Spend £10",
-    url: "https://nr.rialtocasino.com/redirect.aspx?pid=1917562&bid=4875&clickid=",
-    isMobile: true,
-    votes: 1290,
-  },
+  // {
+  //   id: "gg-poker",
+  //   name: "GG Poker",
+  //   logo: "/logos/ggpoker.png",
+  //   rating: 9.6,
+  //   bonus: "100% matched deposit up to $600!",
+  //   url: "https://click.ggpartners.com/?serial=10614&creative_id=75&anid=",
+  //   isMobile: false,
+  //   votes: 1540,
+  // },
+  // {
+  //   id: "rialto-casino",
+  //   name: "Rialto Casino",
+  //   logo: "/logos/rialto.avif",
+  //   rating: 9.4,
+  //   bonus: "Enjoy 100 Free Spins When You Spend £10",
+  //   url: "https://nr.rialtocasino.com/redirect.aspx?pid=1917562&bid=4875&clickid=",
+  //   isMobile: true,
+  //   votes: 1290,
+  // },
   {
     id: "casimba",
     name: "Casimba",
